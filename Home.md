@@ -18,7 +18,15 @@ git clone https://github.com/cs130-w21/12.git
 cd 12
 ```
 
-Deploy the backend:
+Run yarn in project root and subprojects to install project dependencies:
+```
+yarn
+cd backend
+yarn
+cd ..
+```
+
+Deploy the backend from the project root using docker-compose:
 ```
 docker-compose up --build
 ```
@@ -27,7 +35,7 @@ Go to localhost:8080 on your browser.
 Deploy the frontend:
 ```
 cd frontend
-yarn // install dependencies
+yarn
 yarn start
 ```
 A window running localhost:3000 should open up in your local browser.
